@@ -1,0 +1,170 @@
+/* FacultyAttendancePage.css */
+/* Remove boxed look and make layout open and full-width */
+
+.attendance-card {
+  max-width: none;
+  margin: 0;
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  border: none;
+  display: block;
+}
+.attendance-card h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #1e293b;
+  letter-spacing: -1px;
+}
+.attendance-card .slot-info {
+  margin-bottom: 1.5rem;
+  color: #64748b;
+  font-size: 1.13rem;
+  font-weight: 500;
+}
+.students-list {
+  margin-bottom: 1.5rem;
+  max-height: none;
+  overflow-y: visible;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  background: none;
+}
+.student-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 18px;
+  font-size: 1.08rem;
+  color: #1e293b;
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0 0 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+  transition: none;
+}
+.student-row:last-child {
+  margin-bottom: 0;
+  border-bottom: none;
+}
+.student-row:hover {
+  background: #f3f4f6;
+  box-shadow: none;
+}
+input[type="checkbox"] {
+  accent-color: #2563eb;
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+.student-name {
+  font-weight: 600;
+  margin-left: 10px;
+  color: #334155;
+}
+.stats {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  font-size: 0.98rem;
+}
+.stats span {
+  color: #2563eb;
+  font-weight: 700;
+  margin-left: 2px;
+}
+.submit-btn {
+  background: linear-gradient(90deg, #2563eb 0%, #7c3aed 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.85rem 2.2rem;
+  font-size: 1.13rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 1.1rem;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(124,60,237,0.08);
+}
+.submit-btn:hover {
+  background: linear-gradient(90deg, #1d4ed8 0%, #6d28d9 100%);
+  box-shadow: 0 4px 16px rgba(37,99,235,0.10);
+}
+.edit-btn, .fix-btn {
+  background: #fff;
+  color: #7c3aed;
+  font-weight: 700;
+  border: 2px solid #7c3aed;
+  border-radius: 10px;
+  padding: 0.7rem 1.7rem;
+  font-size: 1.08rem;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.edit-btn:hover, .fix-btn:hover {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+.msg {
+  margin-top: 1.3rem;
+  font-size: 1.13rem;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.7rem 1.2rem;
+  display: inline-block;
+}
+.msg.success {
+  color: #16a34a;
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+}
+.msg.error {
+  color: #e53e3e;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+/* Add bottom padding to the button container */
+.attendance-bottom-buttons {
+  margin-top: 32px;
+  margin-bottom: 64px;
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+/* Add padding to the main container */
+.attendance-card {
+  padding-bottom: 60px !important;
+}
+
+/* Add margin to the button section */
+div[style*='marginTop: 40'] {
+  margin-bottom: 60px !important;
+}
+
+@media (max-width: 700px) {
+  .attendance-card h2 {
+    font-size: 1.25rem;
+  }
+  .attendance-card .slot-info {
+    font-size: 1rem;
+  }
+  .student-row {
+    font-size: 0.98rem;
+    padding-bottom: 8px;
+  }
+  
+  /* Mobile padding adjustments */
+  .attendance-bottom-buttons {
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 48px;
+  }
+} 
